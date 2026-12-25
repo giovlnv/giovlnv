@@ -27,10 +27,10 @@ most repositories here are exercises, experiments, and projects created while le
       <img src="https://skillicons.dev/icons?i=lua" />
     </td>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=aws,html,css,js,cpp,php" />
+      <img src="https://skillicons.dev/icons?i=python,java,aws,html,css,js,cpp,php" />
     </td>
     <td align="center">
-      <img src="https://skillicons.dev/icons?i=java,mongodb,python" />
+      <img src="https://skillicons.dev/icons?i=mongodb" />
     </td>
   </tr>
 </table>
